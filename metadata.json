@@ -1,0 +1,6 @@
+{
+  "name": "LocalRank Pro",
+  "description": "Independent US local SEO service provider helping carpet cleaning, plumbing, HVAC, and roofing businesses improve Google visibility, website optimization, and Google Business Profile performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
